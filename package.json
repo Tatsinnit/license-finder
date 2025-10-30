@@ -1,0 +1,39 @@
+{
+  "name": "license-finder-cli",
+  "version": "1.0.0",
+  "description": "A simple CLI tool to find license types of npm package dependencies",
+  "main": "src/index.js",
+  "bin": {
+    "license-finder": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "license",
+    "npm",
+    "dependencies",
+    "cli",
+    "audit"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "commander": "^11.1.0",
+    "cli-table3": "^0.6.3",
+    "chalk": "^4.1.2"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/license-finder-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/license-finder-cli/issues"
+  },
+  "homepage": "https://github.com/yourusername/license-finder-cli#readme"
+}
